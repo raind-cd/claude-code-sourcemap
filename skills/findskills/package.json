@@ -1,0 +1,42 @@
+{
+  "name": "@claude-code/findskills",
+  "version": "1.0.0",
+  "description": "Claude Code skill for analyzing website frontend designs using Firecrawl",
+  "type": "module",
+  "main": "findskills.js",
+  "bin": {
+    "findskills": "findskills.js"
+  },
+  "scripts": {
+    "start": "node findskills.js",
+    "analyze": "node findskills.js",
+    "example": "node findskills.js https://vercel.com standard"
+  },
+  "keywords": [
+    "claude-code",
+    "skill",
+    "website",
+    "design",
+    "frontend",
+    "analysis",
+    "firecrawl",
+    "crawler"
+  ],
+  "author": "Claude Code Community",
+  "license": "MIT",
+  "dependencies": {
+    "firecrawl": "^4.32.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/raind-cd/claude-code-sourcemap.git",
+    "directory": "skills/findskills"
+  },
+  "bugs": {
+    "url": "https://github.com/raind-cd/claude-code-sourcemap/issues"
+  },
+  "homepage": "https://github.com/raind-cd/claude-code-sourcemap/tree/main/skills/findskills"
+}
