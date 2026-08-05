@@ -1,0 +1,23 @@
+{
+  "name": "claude-code-sourcemap",
+  "version": "1.0.0",
+  "description": "[![linux.do](https://img.shields.io/badge/linux.do-huo0-blue?logo=linux&logoColor=white)](https://linux.do)",
+  "main": "extract-sources.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/raind-cd/claude-code-sourcemap.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/raind-cd/claude-code-sourcemap/issues"
+  },
+  "homepage": "https://github.com/raind-cd/claude-code-sourcemap#readme",
+  "dependencies": {
+    "firecrawl": "^4.32.0"
+  }
+}
